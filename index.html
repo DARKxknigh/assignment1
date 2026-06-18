@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>TuteDude Learning Demo</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>Welcome to <mark>TuteDude</mark></h1>
+        <p><em>Learn HTML the smart way</em> with <strong>TuteDude</strong> — your fictional learning companion.</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#extras">Extras</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+        <figure>
+            <img src="image/heroImg-svg.webp" alt="TuteDude Hero Image" title="TuteDude Learning Platform" />
+            <figcaption>Empowering learners through structured HTML practice</figcaption>
+        </figure>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <article>
+                <h2>About TuteDude</h2>
+                <p><abbr title="TuteDude Learning Platform">TuteDude</abbr> was founded on <time
+                        datetime="2023-01-01">January 1, 2023</time> to help learners master <strong>HTML
+                        fundamentals</strong>.</p>
+                <blockquote>
+                    "TuteDude makes learning HTML fun and effective!" — <cite>Web Dev Weekly</cite>
+                </blockquote>
+            </article>
+        </section>
+
+        <!-- Menu Section -->
+        <section id="menu">
+            <h2>Course Menu</h2>
+            <table border="1" style="border-collapse: collapse;">
+                <caption><strong>TuteDude Complete Taco Menu</strong></caption>
+                <thead>
+                    <tr>
+                        <th rowspan="4">Category</th>
+                        <th rowspan="4">Type</th>
+                        <th colspan="2">Small Portion</th>
+                        <th colspan="2">Large Portion</th>
+                    </tr>
+                    <tr>
+                        <th>Qty</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- TuteDude Section -->
+                    <tr>
+                        <td rowspan="3"><strong>TuteDude</strong></td>
+                        <td>Crunchy (Beef)</td>
+                        <td>1</td>
+                        <td>$1.50</td>
+                        <td>3</td>
+                        <td>$3.25</td>
+                    </tr>
+                    <tr>
+                        <td>Crunchy (Chicken)</td>
+                        <td>1</td>
+                        <td>$1.75</td>
+                        <td>3</td>
+                        <td>$3.50</td>
+                    </tr>
+                    <tr>
+                        <!-- <td rowspan="4">Crunchy (Veggie)</td> -->
+                        <td colspan="1">
+                            <table border="1" style="border-collapse: collapse;">
+                                <caption>Crunchy (Veggie)</caption>
+                                <caption>Ingredients</caption>
+                                <caption>Nutrition Info</caption>
+                                <tr>
+                                    <th>Nutrient</th>
+                                    <th>Value</th>
+                                </tr>
+                                <tr>
+                                    <td>Calories</td>
+                                    <td>150 kcal</td>
+                                </tr>
+                                <tr>
+                                    <td>Protein</td>
+                                    <td>5 g</td>
+                                </tr>
+                                <tr>
+                                    <td>Fiber</td>
+                                    <td>4 g</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td>1</td>
+                        <td>$1.25</td>
+                        <td>3</td>
+                        <td>$3.00</td>
+                    </tr>
+
+
+                    <!-- Soft TuteDude Section -->
+                    <tr>
+                        <td rowspan="2"><strong>Soft TuteDude</strong></td>
+                        <td>Soft (Beef)</td>
+                        <td>2</td>
+                        <td>$3.50</td>
+                        <td>4</td>
+                        <td>$6.50</td>
+                    </tr>
+                    <tr>
+                        <td>Soft (Veggie)</td>
+                        <td>2</td>
+                        <td>$3.00</td>
+                        <td>4</td>
+                        <td>$5.50</td>
+                    </tr>
+
+                    <!-- Combos Section -->
+                    <tr>
+                        <td rowspan="2"><strong>Combos</strong></td>
+                        <td>2 Crunchy + Drink</td>
+                        <td colspan="2">$4.50</td>
+                        <td colspan="2" rowspan="3">N/A</td>
+                    </tr>
+
+                    <tr>
+                        <td colspan="1">
+                            <table border="1" style="border-collapse: collapse;">
+                                <caption>2 Soft + Drink</caption>
+                                <caption>Combo Meals Nutrition Facts</caption>
+                                <tr>
+                                    <th>Item</th>
+                                    <th>Calories</th>
+                                    <th>Sugar</th>
+                                </tr>
+                                <tr>
+                                    <td>Soft Taco</td>
+                                    <td>200 kcal</td>
+                                    <td>2 g</td>
+                                </tr>
+                                <tr>
+                                    <td>Drink</td>
+                                    <td>120 kcal</td>
+                                    <td>25 g</td>
+                                </tr>
+                                <tr>
+                                    <td>Total</td>
+                                    <td>320 kcal</td>
+                                    <td>27 g</td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td colspan="2">$5.00</td>
+                    </tr>
+
+                    <!-- Extras Section -->
+                    <tr>
+                        <td rowspan="3"><strong>Extras</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Guacamole</td>
+                        <td colspan="4">$2.00</td>
+                    </tr>
+
+
+                    <tr>
+                        <td>Chips & Salsa</td>
+                        <td colspan="4">$2.00</td>
+                    </tr>
+
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6"><strong>Average Meal Price Range:</strong> $2.00 – $6.50</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <!-- Back to top section -->
+        <section id="" back-to-top" style="padding-top: 5px;">
+            <a href="#top"><i class="fa fa-arrow-up"></i> Back to Top</a>
+        </section>
+        <!-- Trivia Section -->
+        <section id="trivia">
+            <h2>HTML Trivia</h2>
+            <aside>
+                <details>
+                    <summary>Did you know?</summary>
+                    <p>The first website was published by Tim Berners-Lee in 1991!</p>
+                </details>
+            </aside>
+        </section>
+
+        <!-- Extras Section -->
+        <section id="extras">
+            <h2>Media Extras</h2>
+            <div>
+                <audio controls>
+                    <source src="media/demo-music.mp3" type="audio/mpeg" />
+                    Your browser does not support the audio element.
+                </audio>
+            </div>
+            <br>
+            <div>
+                <video controls width="320">
+                    <source src="media/demo-video.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Feedback Form -->
+        <section id="feedback">
+            <h2>Feedback Form</h2>
+            <form>
+                <fieldset>
+                    <legend>Your Feedback</legend>
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required /><br />
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required /><br />
+                    <br />
+                    <label for="course">Favorite Course:</label>
+                    <select id="course" name="course">
+                        <option value="html-basics">HTML Basics</option>
+                        <option value="html-advanced">HTML Advanced</option>
+                    </select><br />
+                </fieldset>
+                <fieldset>
+                    <legend>Your Message</legend>
+                    <label for="message">Message:</label><br />
+                    <textarea id="message" name="message" rows="4" cols="50"></textarea><br />
+                </fieldset>
+                <input type="submit" value="Submit" />
+            </form>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <address>
+            Contact us at: <a href="mailto:support@tutedude.com">support@tutedude.com</a>
+        </address>
+        <p>&copy; <time datetime="2025">2025</time> TuteDude Learning Platform</p>
+    </footer>
+
+</body>
+
+</html>
